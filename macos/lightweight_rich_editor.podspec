@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'lightweight_rich_editor'
-  s.version          = '0.1.1'
+  s.version          = '0.4.0'
   s.summary          = 'A lightweight rich-text editor plugin.'
   s.description      = <<-DESC
 A lightweight rich-text editor plugin for Flutter.

@@ -31,6 +31,10 @@ dependencies:
   lightweight_rich_editor: ^0.4.0
 ```
 
+0.4.0 needs Flutter 3.47 and Dart 3.13 or later, and an app built on
+[`material_ui`](https://pub.dev/packages/material_ui). Apps still on `package:flutter/material.dart`
+should stay on `^0.3.1`.
+
 ## Use it
 
 `LightweightRichEditor` is the toolbar, the editor and the find bar in one widget:
