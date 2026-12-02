@@ -2,7 +2,7 @@
 
 * Uses `material_ui` instead of the Material library built into Flutter, for apps that have moved to it. The editor's
   text field needs the `Material` of the same library: with 0.3.1 it fails with "No Material widget found" inside a
-  `material_ui` app. Needs Dart 3.13 or newer. No change to the editor's own interface.
+  `material_ui` app. Needs Flutter 3.47 and Dart 3.13 or newer. No change to the editor's own interface.
 
 ## 0.3.1
 

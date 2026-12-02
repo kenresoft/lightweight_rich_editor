@@ -28,7 +28,7 @@ text on the clipboard.
 
 ```yaml
 dependencies:
-  lightweight_rich_editor: ^0.3.0
+  lightweight_rich_editor: ^0.4.0
 ```
 
 ## Use it
