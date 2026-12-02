@@ -4,7 +4,7 @@
 // document: metrics / span / line-bottom caches are hit when nothing relevant
 // changed, keyed by text scale and pixel ratio, and a formatting change costs
 // one document pass — not a metric re-measurement.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

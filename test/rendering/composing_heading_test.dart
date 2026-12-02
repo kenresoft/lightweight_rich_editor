@@ -1,5 +1,5 @@
 // A heading must look like a heading while the keyboard is still composing the word.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

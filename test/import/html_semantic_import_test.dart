@@ -1,7 +1,7 @@
 // Semantic HTML import: block structure becomes paragraph structure; CSS never
 // does. Includes realistic browser-copy HTML and the whole paste path
 // (clipboard channel -> ClipboardManager -> document -> rendered span).
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

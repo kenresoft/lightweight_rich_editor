@@ -1,6 +1,6 @@
 // Enter on the empty last line of a code block leaves the block, so ordinary text
 // can follow a block that ends the note; a blank line inside code stays a blank line.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

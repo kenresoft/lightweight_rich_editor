@@ -1,6 +1,6 @@
 // Turning a style OFF at a caret that sits in or after text with that style must
 // stop it for the next typed text (it used to be inherited by the span growing).
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

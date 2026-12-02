@@ -1,7 +1,7 @@
 // Block-level code: paragraph metadata that behaves like a block through
 // editing, undo/redo, rendering, the ruled-paper layer, copy and export.
 import 'dart:ui' show ClipOp;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

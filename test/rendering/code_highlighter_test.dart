@@ -1,6 +1,6 @@
 // Syntax highlighting is presentation only: colour changes on code text, never a
 // change to the text, its layout or the document.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 import 'package:lightweight_rich_editor/src/rendering/code_highlighter.dart';
@@ -100,7 +100,7 @@ void main() {
 
   group('language guess (unlabelled blocks)', () {
     test('recognises common snippets', () {
-      expect(guessLanguage("import 'package:flutter/material.dart';\nvoid main() {}"), 'dart');
+      expect(guessLanguage("import 'package:material_ui/material_ui.dart';\nvoid main() {}"), 'dart');
       expect(guessLanguage('const a = 1;\nconsole.log(a);'), 'javascript');
       expect(guessLanguage('def f(x):\n  return None'), 'python');
       expect(guessLanguage('#include <stdio.h>\nint main() { printf("x"); }'), 'cpp');

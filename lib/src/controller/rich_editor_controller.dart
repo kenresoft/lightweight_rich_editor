@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../clipboard/clipboard_manager.dart';
 import '../clipboard/in_memory_rich_clipboard_delegate.dart';

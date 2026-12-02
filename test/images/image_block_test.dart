@@ -1,6 +1,6 @@
 // An image is a block of blank rows. These tests exercise the document model
 // (insert, edit around, delete, resize, undo, save/load), without any painting.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

@@ -1,6 +1,6 @@
 // A task item ('- [ ] ' / '- [x] ') is drawn as a checkbox glyph, but stays exactly
 // as many characters as the stored marker, so every offset still lines up.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

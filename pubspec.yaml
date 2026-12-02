@@ -1,6 +1,6 @@
 name: lightweight_rich_editor
 description: "A rich-text editor for Flutter that draws notes on ruled paper. Lists, code blocks, pictures, links, find and replace, HTML and Markdown paste."
-version: 0.3.1
+version: 0.4.0
 repository: https://github.com/kenresoft/lightweight_rich_editor
 issue_tracker: https://github.com/kenresoft/lightweight_rich_editor/issues
 topics:
@@ -23,11 +23,12 @@ screenshots:
     path: screenshots/05-dark.png
 
 environment:
-  sdk: ^3.12.1
+  sdk: ^3.13.0
   flutter: ">=3.0.0"
 
 dependencies:
   html: ^0.15.7
+  material_ui: ^1.11.1
   url_launcher: ^6.3.3
   web: ^1.1.1
   flutter:

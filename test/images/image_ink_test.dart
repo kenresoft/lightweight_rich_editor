@@ -1,7 +1,7 @@
 // A white logo on nothing vanishes on a light page: such pictures get a contrasting card.
 import 'dart:ui' as ui;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/src/images/rich_image_cache.dart';
 

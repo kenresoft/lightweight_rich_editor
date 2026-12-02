@@ -1,7 +1,7 @@
 // The field's scroll area ends `paddingBottom` above the editor's bottom edge.
 // Text scrolling through that gap must be drawn whole, not cut mid-glyph at an
 // invisible edge above the bottom bar.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

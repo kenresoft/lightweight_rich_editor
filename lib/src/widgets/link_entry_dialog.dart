@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Reusable link-entry form body, shared between [showLinkEntryDialog]
 /// and [showLinkEntryBottomSheet] so both presentations stay visually

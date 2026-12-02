@@ -1,7 +1,7 @@
 // The mounted editor must feed the *same* effective scaler / pixel ratio /
 // pitch to the TextField's strut, the measured text, the renderer's active
 // metrics and the ruled-lines painter.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

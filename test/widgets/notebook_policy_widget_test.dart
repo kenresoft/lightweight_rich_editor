@@ -4,7 +4,7 @@
 // out exactly the rows the metrics predict: same pitch, same row bottoms as the
 // ruled-lines painter, no double scaling, at accessibility text scales and
 // fractional pixel ratios.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

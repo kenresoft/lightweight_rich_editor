@@ -1,6 +1,6 @@
 // Enter at the end of a code block: the first Enter adds a code line, the next one on that
 // empty line leaves the block, wherever the block sits in the note.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

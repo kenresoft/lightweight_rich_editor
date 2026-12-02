@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 
 import 'sample_picture.dart';

@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 import 'dart:ui' show PointMode;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../images/rich_image_cache.dart';
 import '../models/image_block.dart' show pendingImageId;

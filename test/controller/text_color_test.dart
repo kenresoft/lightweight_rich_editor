@@ -1,6 +1,6 @@
 // Text colour: apply, change, remove, mixed selections, collapsed-caret typing,
 // undo/redo, clear formatting, copy/paste and import/export.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

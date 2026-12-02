@@ -1,6 +1,6 @@
 // A line that becomes a list item stops being a heading; the checklist marker never gains
 // spaces by being typed over, deleted and retyped.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

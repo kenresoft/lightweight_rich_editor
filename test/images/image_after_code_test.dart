@@ -1,6 +1,6 @@
 // A picture put in at the end of a code line (or a heading) leaves an ordinary line after it,
 // where the caret goes: typing there is normal text, not one more line of the block.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

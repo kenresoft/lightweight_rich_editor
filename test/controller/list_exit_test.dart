@@ -1,6 +1,6 @@
 // Enter on an empty list item ends the list: the item becomes an empty paragraph
 // and the caret stays on it (no stray blank row after the list).
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 

@@ -5,7 +5,7 @@ import 'dart:ui';
 import 'package:flutter/gestures.dart' show kTouchSlop;
 import 'package:flutter/rendering.dart' show RenderEditable;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../clipboard/native/rich_clipboard_platform.dart';

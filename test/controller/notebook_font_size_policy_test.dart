@@ -6,7 +6,7 @@
 //
 // "Rendered" is read from the span the renderer really produces (with real
 // Roboto faces), not from the stored attributes.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

@@ -13,7 +13,7 @@
 // The theme below mirrors the Notebook app's configuration in
 // `RuledRichEditor` (lineHeight 30, base 16, h1/h2/h3 = 24/21/18).
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

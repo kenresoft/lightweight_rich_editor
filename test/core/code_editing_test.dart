@@ -1,7 +1,7 @@
 // Editing inside a code block: Enter keeps the indentation, Tab / Shift+Tab
 // indent and outdent (one undo step), Backspace and merges leave the block and
 // its text intact, language changes never touch the text.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';

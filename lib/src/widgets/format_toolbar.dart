@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../controller/rich_editor_controller.dart';
 import '../models/attribute_type.dart';

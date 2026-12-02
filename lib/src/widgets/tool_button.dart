@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A toolbar action button that never steals keyboard focus from the
 /// editor's `TextField`.

@@ -1,6 +1,6 @@
 // Link opening: URL normalization/validation, the launcher, and the editor
 // path from a tap on a rendered link to the platform launcher.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';

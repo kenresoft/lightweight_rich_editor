@@ -1,3 +1,9 @@
+## 0.4.0
+
+* Uses `material_ui` instead of the Material library built into Flutter, for apps that have moved to it. The editor's
+  text field needs the `Material` of the same library: with 0.3.1 it fails with "No Material widget found" inside a
+  `material_ui` app. Needs Dart 3.13 or newer. No change to the editor's own interface.
+
 ## 0.3.1
 
 * Compiles to WebAssembly: the picture download now lives behind a conditional import, so `dart:io` is no longer reachable from the web build. Pasted `data:` pictures work on every platform; fetching a picture from a web address still needs a non-browser platform and returns nothing in a browser, as before.

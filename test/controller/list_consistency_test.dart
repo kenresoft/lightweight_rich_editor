@@ -2,7 +2,7 @@
 // indentation, converting between kinds keeps the depth, numbers count properly through nesting,
 // Enter and Backspace step out of nested items, the caret stays out of the marker, and every list
 // edit with its renumbering is one undo step.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lightweight_rich_editor/lightweight_rich_editor.dart';
 
